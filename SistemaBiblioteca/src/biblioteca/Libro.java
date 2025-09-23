@@ -20,7 +20,7 @@ public class Libro {
 	public int getisbn() {
         return isbn;
 	}
-	void mostrarinfo() {
+	void mostrarInfo() {
 		System.out.println(" Título: " + titulo + " --> Autor: " + autor + " --> ISBN: " + isbn );
 	} 
 }
