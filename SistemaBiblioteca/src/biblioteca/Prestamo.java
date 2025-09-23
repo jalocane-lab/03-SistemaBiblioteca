@@ -8,7 +8,6 @@ public class Prestamo {
 	
 
 	public Prestamo(Libro libro, Socio socio, String fechaInicio, String fechaFin) {
-		super();
 		this.libro = libro;
 		this.socio = socio;
 		this.fechaInicio = fechaInicio;
